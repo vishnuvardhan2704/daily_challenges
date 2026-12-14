@@ -1,0 +1,1 @@
+select e3.name as Employee from Employee e1 join Employee e3 on e1.id = e3.managerid  where e1.salary< e3.salary
